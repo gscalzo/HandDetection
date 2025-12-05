@@ -15,6 +15,13 @@ A real-time hand tracking application built with [Google MediaPipe](https://deve
 -   **Multi-Camera Support**: Automatically enumerates available video inputs and allows dynamic switching.
 -   **Responsive UI**: Clean, dark-themed interface with mirrored video feedback for intuitive interaction.
 
+
+## 📸 Demo
+
+| Tilt Left | Center / Right Tilt | Action (Click) |
+|:---:|:---:|:---:|
+| ![Left Tilt](./images/left.png) | ![Right Tilt](./images/right.png) | ![Click Action](./images/click.png) |
+
 ## 🛠️ Tech Stack
 
 -   **Runtime**: [Bun](https://bun.sh) - A fast all-in-one JavaScript runtime.
