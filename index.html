@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hand Gesture Control</title>
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <div id="menu-overlay" class="overlay">
+        <h1>Hand Controller</h1>
+        <p>Ensure your camera is enabled.</p>
+        <select id="camera-select"></select>
+        <button id="start-btn">Start Detection</button>
+      </div>
+
+      <div id="game-interface" class="hidden">
+        <div class="status-bar">
+          <div class="tilt-control">
+            <span>Tilt:</span>
+            <input type="range" id="tilt-slider" min="-1" max="1" step="0.01" value="0" readonly>
+            <span id="tilt-value">0%</span>
+          </div>
+          <div class="gesture-status">
+            Status: <span id="gesture-name">Waiting...</span>
+            <div id="click-indicator" class="indicator">CLICK</div>
+          </div>
+        </div>
+        
+        <div class="video-container">
+          <video id="webcam" autoplay playsinline></video>
+          <canvas id="output_canvas"></canvas>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
